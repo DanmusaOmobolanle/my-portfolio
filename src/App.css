@@ -461,3 +461,40 @@ body {
     text-align: center;
   }
 }
+
+
+.project-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.project-links a {
+  color: #b76e89;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.project-links a:hover {
+  color: #8f4965;
+}
+
+.project-links a:focus-visible {
+  outline: 2px solid #b76e89;
+  outline-offset: 4px;
+}
+
+.project-status {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 6px 12px;
+  border-radius: 20px;
+  background-color: #f8e9ee;
+  color: #a45d78;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}

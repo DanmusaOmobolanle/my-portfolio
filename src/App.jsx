@@ -61,13 +61,34 @@ function App() {
               <div className="project-info">
                 <h3>FocusFlow</h3>
                 <p>
-                  A productivity app designed to make task management feel
-                  simple and organized.
+                  A personal productivity app built to make task management
+                  simple and organized. Features task creation, editing,
+                  reminders, search, filters and an installable PWA experience.
                 </p>
+
                 <div className="project-tags">
                   <span>React</span>
-                  <span>CSS</span>
                   <span>JavaScript</span>
+                  <span>CSS</span>
+                  <span>PWA</span>
+                </div>
+
+                <div className="project-links">
+                  <a
+                    href="https://focusflow-azure-one.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Demo ↗
+                  </a>
+
+                  <a
+                    href="https://github.com/bolanledanmusa/focusflow"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    GitHub ↗
+                  </a>
                 </div>
               </div>
             </article>
@@ -89,6 +110,7 @@ function App() {
                   <span>Css</span>
                   <span>API</span>
                 </div>
+                <p className="project-status">Coming soon</p>
               </div>
             </article>
 
@@ -109,6 +131,7 @@ function App() {
                   <span>API</span>
                   <span>JavaScript</span>
                 </div>
+                <p className="project-status">Coming soon</p>
               </div>
             </article>
 
@@ -129,6 +152,7 @@ function App() {
                   <span>Routing</span>
                   <span>CSS</span>
                 </div>
+                <p className="project-status">Coming soon</p>
               </div>
             </article>
           </div>

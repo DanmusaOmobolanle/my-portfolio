@@ -75,7 +75,7 @@ function App() {
 
                 <div className="project-links">
                   <a
-                    href="https://github.com/DanmusaOmobolanle/focusflow"
+                    href="https://focusflow-azure-one.vercel.app/"
                     target="_blank"
                     rel="noopener noreferrer"
                   >

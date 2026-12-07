@@ -149,16 +149,59 @@ function App() {
               </div>
               <div className="project-info">
                 <h3>Atmos</h3>
-                <p>
-                  A weather dashboard that makes everyday forecasts easy to
-                  explore.
-                </p>
+                <p className="case-intro">A weather app without the clutter.</p>
+
+                <div className="case-study">
+                  <p className="case-row">
+                    <strong>The problem:</strong> many weather apps are crowded
+                    and confusing, so a simple question like "what's the
+                    weather?" takes more effort than it should.
+                  </p>
+                  <p className="case-row">
+                    <strong>What I built:</strong> a React weather dashboard.
+                    Search any city to see current conditions and a 7-day
+                    forecast, with no stress.
+                  </p>
+                  <p className="case-row">
+                    <strong>My focus:</strong> a simple, easy-to-use interface
+                    that gives you the answer in seconds.
+                  </p>
+                  <p className="case-row">
+                    <strong>Key decisions:</strong> I used the Open-Meteo API,
+                    which needs no API key, so there's no secret to leak from
+                    the front-end code. I also made Atmos an installable PWA, so
+                    it works like a real app on a phone or laptop.
+                  </p>
+                  <p className="case-row">
+                    <strong>Up next:</strong> a °C/°F toggle, saved recent
+                    searches and a "use my location" button.
+                  </p>
+                </div>
+
                 <div className="project-tags">
                   <span>React</span>
                   <span>API</span>
                   <span>JavaScript</span>
+                  <span>PWA</span>
                 </div>
-                <p className="project-status">Coming soon</p>
+
+                <div className="project-links">
+                  <a
+                    href="https://atmos-puce.vercel.app/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Live Demo ↗
+                  </a>
+
+                  <a
+                    href="https://github.com/DanmusaOmobolanle/atmos"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    Source Code ↗
+                  </a>
+                </div>
               </div>
             </article>
 

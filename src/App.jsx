@@ -1,5 +1,11 @@
 import "./App.css";
 
+// Edit your links here in one place.
+const WHATSAPP_URL = "https://wa.me/2349095862872";
+const LINKEDIN_URL = "https://www.linkedin.com/in/omobolanle-danmusa";
+const GITHUB_URL = "https://github.com/DanmusaOmobolanle";
+const EMAIL = "Danmusaomobolanle@gmail.com";
+
 function App() {
   return (
     <div className="portfolio">
@@ -11,32 +17,34 @@ function App() {
         <div className="nav-links">
           <a href="#work">Work</a>
           <a href="#about">About</a>
-          <a href="#contact">Contact</a>
           <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
         </div>
       </nav>
 
       <main>
         <section className="hero">
-          <p className="availability">Available for opportunities</p>
+          <p className="availability">
+            Available for frontend roles and freelance projects
+          </p>
           <h1>
-            Building thoughtful
+            I design and build
             <br />
-            digital experiences
+            websites people trust.
           </h1>
 
           <h2>Frontend Developer & Designer.</h2>
 
           <p className="hero-description">
-            I create clean, responsive and engaging web experiences with a focus
-            on thoughtful design and functional interfaces.
+            Based in Lagos. I build fast, responsive React interfaces, and I
+            design them too, so what you get looks right and works right.
           </p>
           <div className="hero-buttons">
             <a href="#work" className="primary-button">
-              Explore my work
+              See my work
             </a>
             <a href="#contact" className="secondary-button">
-              Get in touch
+              Hire me for a project
             </a>
           </div>
         </section>
@@ -44,7 +52,7 @@ function App() {
         <section className="projects" id="work">
           <div className="section-heading">
             <p className="section-label">A SELECTION OF MY WORK</p>
-            <h2>Things i have been working on.</h2>
+            <h2>Things I have been working on.</h2>
             <p className="section-description">
               A collection of projects exploring thoughtful design, frontend
               development and interactive experiences.
@@ -60,11 +68,30 @@ function App() {
 
               <div className="project-info">
                 <h3>FocusFlow</h3>
-                <p>
-                  A personal productivity app built to make task management
-                  simple and organized. Features task creation, editing,
-                  reminders, search, filters and an installable PWA experience.
+                <p className="case-intro">
+                  A task manager that stays out of your way.
                 </p>
+
+                <div className="case-study">
+                  <p className="case-row">
+                    <strong>The problem:</strong> most to-do apps are cluttered,
+                    so people stop using them.
+                  </p>
+                  <p className="case-row">
+                    <strong>What I built:</strong> a clean React PWA with task
+                    creation, editing, reminders, search and filters. It's
+                    installable and works like a native app on your phone.
+                  </p>
+                  <p className="case-row">
+                    <strong>My focus:</strong> keeping the interface simple, so
+                    adding a task takes seconds.
+                  </p>
+
+                  <p className="case-row">
+                    <strong>Key decision:</strong> I made it a PWA so it can be
+                    installed and used on a phone like a native app.
+                  </p>
+                </div>
 
                 <div className="project-tags">
                   <span>React</span>
@@ -83,11 +110,11 @@ function App() {
                   </a>
 
                   <a
-                    href="https://github.com/DanmusaOmobolanle/my-portfolio"
+                    href="https://github.com/DanmusaOmobolanle/focusflow"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    GitHub ↗
+                    Source Code ↗
                   </a>
                 </div>
               </div>
@@ -158,6 +185,16 @@ function App() {
           </div>
         </section>
 
+        <section className="services">
+          <p className="section-label">WHAT I CAN BUILD FOR YOU</p>
+          <div className="services-list">
+            <span>Landing pages</span>
+            <span>Portfolio sites</span>
+            <span>Brand websites</span>
+            <span>Web app UI</span>
+          </div>
+        </section>
+
         <section className="about" id="about">
           <div className="about-content">
             <div className="about-heading">
@@ -167,30 +204,51 @@ function App() {
                 <br />
                 Code-driven.
               </h2>
+
+              {/* <img
+                src="/photo.jpg"
+                alt="Portrait of Danmusa Omobolanle"
+                className="about-photo"
+              /> */}
+
+              <div className="about-photo about-photo-placeholder">B.</div>
             </div>
 
             <div className="about-text">
               <p>
-                I'm a frontend developer and designer passionate about creating
-                digital experiences that are both visually engaging and
-                genuinely useful.
+                I'm Omobolanle, a frontend developer and designer based in
+                Lagos. I taught myself HTML, CSS, JavaScript and React, along
+                with graphic design and video editing, so I can take a project
+                from idea to a finished, polished page.
               </p>
 
               <p>
-                I enjoy turning ideas into functional interfaces, paying
-                attention to the details that make a website intuitive,
-                accessible and enjoyable to use.
+                Beyond client work, I run Her Quiet Power, a TikTok-based
+                platform where I create content for women on dating and
+                emotional regulation. I also built and sell my own digital
+                product, The Dating Regulation Handbook. That taught me how to
+                understand an audience, communicate clearly and ship something
+                people pay for, and I bring that to every website I build.
               </p>
 
               <p>
-                My approach combines creativity with problem-solving. I'm
-                constantly learning, experimenting and finding better ways to
-                bring ideas to life through code.
+                I hold a B.Sc. in Political Science from Lagos State University,
+                which trained me to research, think critically and communicate
+                clearly.
               </p>
 
-              <a href="#contact" className="about-link">
-                Let's work together ↗
-              </a>
+              <div className="about-actions">
+                <a
+                  href="/Danmusa Omobolanle.cv.pdf"
+                  download="Danmusa-Omobolanle-CV.pdf"
+                  className="secondary-button"
+                >
+                  Download my CV
+                </a>
+                <a href="#contact" className="about-link">
+                  Let's work together ↗
+                </a>
+              </div>
             </div>
           </div>
         </section>
@@ -246,23 +304,28 @@ function App() {
         <section className="contact" id="contact">
           <p className="section-label">LET'S CONNECT</p>
 
-          <h2>
-            Have a project in mind?
-            <br />
-            Let's make it happen.
-          </h2>
+          <h2>Let's build something.</h2>
 
           <p className="contact-description">
-            I'm open to exciting opportunities, collaborations and conversations
-            about building great digital experiences.
+            Hiring for a frontend role? Need a website for your brand? Send me a
+            message. I read every one and reply as soon as I can.
           </p>
 
-          <a
-            href="mailto:Danmusaomobolanle@gmail.com"
-            className="primary-button"
-          >
-            Get in touch ↗
+          <a href={`mailto:${EMAIL}`} className="primary-button">
+            Email me ↗
           </a>
+
+          <div className="contact-links">
+            <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer">
+              WhatsApp ↗
+            </a>
+            <a href={LINKEDIN_URL} target="_blank" rel="noopener noreferrer">
+              LinkedIn ↗
+            </a>
+            <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
+              GitHub ↗
+            </a>
+          </div>
         </section>
       </main>
 
@@ -271,9 +334,9 @@ function App() {
           B.
         </a>
 
-        <p>Designed & built with care.</p>
+        <p>Designed & built by me.</p>
 
-        <p>© 2026 Omobolanle. All rights reserved.</p>
+        <p>© 2026 Danmusa Omobolanle.</p>
       </footer>
     </div>
   );

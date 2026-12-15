@@ -1,5 +1,5 @@
 import "./App.css";
-import { Analytics } from "@vercel/analytics/next";
+import { Analytics } from "@vercel/analytics/react";
 
 // Edit your links here in one place.
 const WHATSAPP_URL = "https://wa.me/2349095862872";

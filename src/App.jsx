@@ -248,13 +248,13 @@ function App() {
                 Code-driven.
               </h2>
 
-              {/* <img
-                src="/photo.jpg"
-                alt="Portrait of Danmusa Omobolanle"
-                className="about-photo"
-              /> */}
-
-              <div className="about-photo about-photo-placeholder">B.</div>
+              <div className="about-photo">
+                <img
+                  src="/My-portfolio-image.jpg"
+                  alt="Portrait of Danmusa Omobolanle"
+                  className="about-photo"
+                />
+              </div>
             </div>
 
             <div className="about-text">

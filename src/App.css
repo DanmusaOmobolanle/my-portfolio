@@ -133,28 +133,22 @@ body {
     padding: 0 6%;
   }
 
+  .navbar {
+    gap: 20px;
+    padding: 22px 0;
+  }
+
+  .logo {
+    font-size: 22px;
+    flex-shrink: 0;
+  }
+
   .nav-links {
-    gap: 15px;
+    gap: 12px;
   }
 
   .nav-links a {
-    font-size: 12px;
-  }
-
-  .hero {
-    padding: 100px 0 70px;
-  }
-
-  .hero h1 {
-    letter-spacing: -2px;
-  }
-
-  .hero h2 {
-    font-size: 20px;
-  }
-
-  .hero-buttons {
-    flex-wrap: wrap;
+    font-size: 11px;
   }
 }
 
@@ -611,4 +605,10 @@ body {
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.3px;
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding-top: 60px;
+  }
 }
